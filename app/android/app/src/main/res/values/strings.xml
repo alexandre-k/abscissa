@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Abscissa</string>
+    <string name="title_activity_main">Abscissa</string>
+    <string name="package_name">app.abscissa.calculator</string>
+    <string name="custom_url_scheme">app.abscissa.calculator</string>
+</resources>
